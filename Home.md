@@ -1,0 +1,11 @@
+# Welcome to my wiki page!
+All my mods their wiki's will be put here after im done with them.\
+For now, the info will only be on their mod pages:
+
+- [Sea Weapons](https://modrinth.com/mod/sea-weapons)
+- [Reeling Scythes](https://modrinth.com/mod/reeling-scythes)
+- [Backslot Mod](https://modrinth.com/mod/backslot-mod)
+- [Mede's Decor](https://modrinth.com/mod/medes-decor)
+- [Plushiez](https://modrinth.com/mod/plushiez)
+- [Smallify](https://modrinth.com/mod/smallify)
+- [Origins Weapons](https://modrinth.com/mod/origins-weapons)
