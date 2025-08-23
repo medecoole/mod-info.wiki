@@ -1,4 +1,3 @@
-# Sea Weapons
 "When tridents arent enough"
 
 This Mod Currently adds two weapons, The "Anchor Hammer" and The "Nautilus Longsword"!
