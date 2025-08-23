@@ -2,7 +2,7 @@
 All my mods their wiki's will be put here after im done with them.\
 For now, the info will only be on their mod pages:
 
-- [Sea Weapons](https://modrinth.com/mod/sea-weapons)
+- [Sea Weapons](https://modrinth.com/mod/sea-weapons) (Has a Wiki here)
 - [Reeling Scythes](https://modrinth.com/mod/reeling-scythes)
 - [Backslot Mod](https://modrinth.com/mod/backslot-mod)
 - [Mede's Decor](https://modrinth.com/mod/medes-decor)
