@@ -1,11 +1,17 @@
 ## The Backslot
-The backslot is a hotbar slot-like slot that stores one stack of items, can be selected and doesnt drop on death. There are also two keybinds to acces it, more on those later.
+The backslot is a slot that acts as an extra hotbar slot, can be selected and doesnt drop on death.\
+There are also two keybinds to acces it, more on those later.
 
 ## Keybinds
 This mod adds 2 keybinds:
 - Swap With Backslot: Swaps the item you are currently holding with the item in the backslot!
 - Select Backslot Item: will make the item in the backslot act as if in the main hand,\
    allowing full usage of the item!
+
+## Backslot Balancing
+Items and blocks can be put in a configurable list to make them unable to equip into the backslot.\
+Is a modded item bugged? Disable it!\
+Is a item/block (like shulker boxes) too good to keep post death?  Disable it!
 
 ## Commands
 If you are worried about players hiding items from admins in theire backslot, worry no more!\
