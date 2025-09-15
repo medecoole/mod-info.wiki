@@ -23,6 +23,6 @@ This mod also adds 2 new admin commands:
 This mod also includes configuration options:
 - Blacklisted items and blocks: For items and blocks that should not be in the backslot.
 - Large Items: For items that use a larger model and thus need to be scaled up in the backslot.
-- Should Drop Backslot Item On Death: For changing if items on your backslot items drop after dying.
+- Should Drop Backslot Item On Death: For changing if items on your backslot drop after dying.
 ## Preview Picture
 ![Backslot Showcase](https://cdn.modrinth.com/data/FaerFwHL/images/590c4cd1c17534b84bc75000d4ddefaebb8e88e3.png)
