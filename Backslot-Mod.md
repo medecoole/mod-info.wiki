@@ -21,7 +21,7 @@ This mod also adds 2 new admin commands:
 
 ## Configuration
 This mod also includes configuration options:
-- Blacklisted items and blocks: For items and blocks that should not be in the backslot.
+- Blacklisted/Whitelisted items/item tags: For changing what items should or should not go into the backslot
 - Large Items: For items that use a larger model and thus need to be scaled up in the backslot.
 - Should Drop Backslot Item On Death: For changing if items on your backslot drop after dying.
 ## Preview Picture
