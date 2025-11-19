@@ -29,9 +29,9 @@ This mod also includes configuration options:
 You can now add Compatibility for this mod using texturepacks or your mods assets folder!\
 If you are making a item with a custom model, but it doesnt look good on the backslot, you can change that!\
 Simply go under your namespace inside the assets folder then add a folder called "back_transforms" \
-and inside there add a .json file named after your item's ID.\
+and inside there add a .json file named after your item's ID.
 
-Example: "assets/your_mod_id/back_transforms/your_item.json"\
+Example: "assets/your_mod_id/back_transforms/your_item.json"
 
 Inside this json file you can edit how the item is shown, here you see the default settings:\
 
