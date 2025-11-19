@@ -33,7 +33,7 @@ and inside there add a .json file named after your item's ID.
 
 Example: "assets/your_mod_id/back_transforms/your_item.json"
 
-Inside this json file you can edit how the item is shown, here you see the default settings:\
+Inside this json file you can edit how the item is shown, here you see the default settings:
 
 <img width="158" height="214" alt="image" src="https://github.com/user-attachments/assets/69f8fca5-93c3-463a-b5be-cd182169ccdc" />
 
