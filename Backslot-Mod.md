@@ -24,5 +24,18 @@ This mod also includes configuration options:
 - Blacklisted/Whitelisted items/item tags: For changing what items should or should not go into the backslot
 - Large Items: For items that use a larger model and thus need to be scaled up in the backslot.
 - Should Drop Backslot Item On Death: For changing if items on your backslot drop after dying.
+
+## Mod Compatibility (new with 1.1.4)
+You can now add Compatibility for this mod using texturepacks or your mods assets folder!\
+If you are making a item with a custom model, but it doesnt look good on the backslot, you can change that!\
+Simply go under your namespace inside the assets folder then add a folder called "back_transforms" \
+and inside there add a .json file named after your item's ID.\
+
+Example: "assets/your_mod_id/back_transforms/your_item.json"\
+
+Inside this json file you can edit how the item is shown, here you see the default settings:\
+
+<img width="158" height="214" alt="image" src="https://github.com/user-attachments/assets/69f8fca5-93c3-463a-b5be-cd182169ccdc" />
+
 ## Preview Picture
 ![Backslot Showcase](https://cdn.modrinth.com/data/FaerFwHL/images/590c4cd1c17534b84bc75000d4ddefaebb8e88e3.png)
