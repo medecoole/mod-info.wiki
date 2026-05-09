@@ -5,6 +5,7 @@
 ## Double Axe
 - Swap side: Sneak-Right-clicking will make the side of the double axe swap!
 - Both sides enchant differently: The large side enchants like an axe, the small side enchants like a sword!
+- Hold Right-Click to charge an attack with the currently selected side that deals more damage!
 ## Claw
 - Right-click to attack: If you right-click with a claw, you can attack an extra time! It ignores immunity frames, so you can hit twice in one go!
 - Can attack in off-hand: Right-click attacking works in the off-hand, dealing extra damage!
@@ -19,8 +20,12 @@ Now, what if you want a more *unique* scythe? Well, skins got you covered! Just 
 - Cake
 - Bone
 - Wooden
+- Copper
+- Carrot
 - Rainbow
+- ???
 
 ## Recommended mods:
 Altho not necessary Reeling Scythes has always been play tested with the [Enchancement](https://modrinth.com/mod/enchancement) mod, so keep that in mind while playing.
+Reeling Scythes is also compatible with the Backslot Mod!
 
