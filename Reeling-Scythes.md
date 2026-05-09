@@ -27,5 +27,6 @@ Now, what if you want a more *unique* scythe? Well, skins got you covered! Just 
 
 ## Recommended mods:
 Altho not necessary Reeling Scythes has always been play tested with the [Enchancement](https://modrinth.com/mod/enchancement) mod, so keep that in mind while playing.
+
 Reeling Scythes is also compatible with the Backslot Mod!
 
