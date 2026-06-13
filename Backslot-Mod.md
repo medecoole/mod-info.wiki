@@ -8,11 +8,6 @@ This mod adds 2 keybinds:
 - Select Backslot Item: will make the item in the backslot act as if in the main hand,\
    allowing full usage of the item!
 
-## Backslot Balancing
-Items and blocks can be put in a configurable list to make them unable to equip into the backslot.\
-Is a modded item bugged? Disable it!\
-Is a item/block (like shulker boxes) too good to keep post death?  Disable it!
-
 ## Commands
 If you are worried about players hiding items from admins in theire backslot, worry no more!\
 This mod also adds 2 new admin commands:
@@ -25,17 +20,20 @@ This mod also includes configuration options:
 - Large Items: For items that use a larger model and thus need to be scaled up in the backslot.
 - Should Drop Backslot Item On Death: For changing if items on your backslot drop after dying.
 
-## Mod Compatibility (new with 1.1.4)
+## Mod Compatibility
 You can now add Compatibility for this mod using texturepacks or your mods assets folder!\
 If you are making a item with a custom model, but it doesnt look good on the backslot, you can change that!\
 Simply go under your namespace inside the assets folder then add a folder called "back_transforms" \
 and inside there add a .json file named after your item's ID.
 
-Example: "assets/your_mod_id/back_transforms/your_item.json"
+Example: "assets/your_mod_id/back_transforms/your_item.json"\
+You can also do this for entire Item Tags, for example: "assets/your_mod_id/back_transforms/tags/your_tag.json"
 
 Inside this json file you can edit how the item is shown, here you see the default settings:
 
-<img width="158" height="214" alt="image" src="https://github.com/user-attachments/assets/69f8fca5-93c3-463a-b5be-cd182169ccdc" />
+![Default Json file](https://cdn.modrinth.com/data/cached_images/678a494f20b7dc03af6eadabb90cf13640a2cee7.png)
 
+There is a mod that lets you automatically generate the json files called [Backslot Mod: Json Generator](https://modrinth.com/mod/backslot-mod-json-generator).\
+There is also an Example ResourcePack that uses a tag called [Belt Bundles](https://modrinth.com/resourcepack/belt-bundles).
 ## Preview Picture
 ![Backslot Showcase](https://cdn.modrinth.com/data/FaerFwHL/images/590c4cd1c17534b84bc75000d4ddefaebb8e88e3.png)
